@@ -1,0 +1,7 @@
+1. Jupyter Notebook is used for data analysis, experimentation, and testing Python code interactively.
+
+2. Notebooks are useful for displaying charts, visualizations, results, and explanations using Markdown.
+
+3. Python `.py` files are used for developing applications, writing reusable functions, and automating tasks.
+
+4. `.py` files are preferred for larger projects, production code, debugging, and version control.
