@@ -1,58 +1,86 @@
-# Employee Data Analysis
+# Employee Data Analysis – Week 1 Project
 
 ## Project Overview
-This project focuses on analyzing employee data using Python and Pandas. The objective is to understand employee attrition and identify factors that may influence employee turnover.
+This project analyses employee data to understand salary patterns, workforce distribution, and employee attrition using Python.
 
 ## Dataset
-**IBM HR Analytics Employee Attrition Dataset**
-
+- Dataset: IBM HR Analytics Employee Attrition
 - Total records: 1,470
 - Total columns: 35
-- File format: CSV
-
-Dataset source: [GitHub – IBM HR Analytics Dataset](https://github.com/mragpavank/ibm-hr-analytics-attrition-dataset)
-
-The dataset is fictional and intended for analytics practice.
+- Cleaned dataset: `data/clean_data.csv`
 
 ## Technologies Used
 - Python
 - Pandas
+- NumPy
+- Matplotlib
 - Jupyter Notebook
-- Git
-- GitHub
+- Streamlit
 
 ## Project Structure
 ```text
-Employee-Data-Analysis/
+Project_Week1_Employee_Customer_DataAnalysis/
+│
 ├── data/
-│   └── WA_Fn-UseC_-HR-Employee-Attrition.csv
+│   ├── WA_Fn-UseC_-HR-Employee-Attrition.csv
+│   └── clean_data.csv
+│
 ├── notebooks/
 │   └── employee_analysis.ipynb
-├── .gitignore
+│
+├── reports/
+│   ├── figures/
+│   ├── employee_analysis.html
+│   └── Project_Summary.md
+│
+├── app.py
+├── requirements.txt
 └── README.md
 ```
 
-## Initial Data Analysis
-The following operations were performed:
+## Installation
 
-1. Loaded the CSV dataset using Pandas.
-2. Checked dataset dimensions using `shape`.
-3. Inspected columns and data types using `info()`.
-4. Generated statistical summaries using `describe()`.
-5. Checked missing values using `isna().sum()`.
-6. Checked duplicate records using `duplicated().sum()`.
+Clone the repository:
 
-## Business Questions
-1. Which department has the highest employee attrition?
-2. Does working overtime increase employee attrition?
-3. Which job roles have the highest employee turnover?
-4. Does job satisfaction affect employee attrition?
-5. Is there a relationship between employee age and attrition?
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
 
-## Notebook
-`notebooks/employee_analysis.ipynb`
+Navigate to the project folder:
 
-Contains the initial dataset loading, summary, and business questions.
+```bash
+cd Project_Week1_Employee_Customer_DataAnalysis
+```
 
-## Project Status
-Initial data exploration completed. Further analysis and visualization will be performed in upcoming stages.
+Install dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+## How to Run
+
+Open the Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Open `notebooks/employee_analysis.ipynb` and run the cells.
+
+To launch the Streamlit dashboard:
+
+```bash
+python -m streamlit run app.py
+```
+
+## Analysis and Deliverables
+- Data cleaning and preprocessing
+- Exploratory Data Analysis (EDA)
+- Five visualisations
+- Summary report
+- HTML notebook export
+- Streamlit dashboard (bonus)
+
+## Conclusion
+The project explores employee data, identifies useful patterns, and provides recommendations to support workforce analysis.
