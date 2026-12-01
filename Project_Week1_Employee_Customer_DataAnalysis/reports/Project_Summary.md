@@ -6,25 +6,34 @@ The objective of this project is to analyse employee data to understand workforc
 
 ## 2. Dataset Description
 
-- **Dataset:** IBM HR Analytics Employee Attrition
-- **Total records:** 1,470 employees
-- **Total columns:** 35
-- **Data cleaning:** Missing values and duplicate records were checked. The cleaned dataset contains 0 missing values and 0 duplicate rows.
-- **Tools used:** Python, Pandas, NumPy, Matplotlib and Jupyter Notebook.
+- Dataset: IBM HR Analytics Employee Attrition
+- Total records:1,470 employees
+- Total columns: 35
+- Data cleaning: Missing values and duplicate records were checked. The cleaned dataset contains 0 missing values and 0 duplicate rows.
+- Tools used: Python, Pandas, NumPy, Matplotlib and Jupyter Notebook.
 
 ## 3. Three Key Insights
 
-1. **Income and job level:** JobLevel and MonthlyIncome have a strong positive correlation of **0.9503**. Employees at higher job levels generally earn higher monthly incomes.
+1. Income and job level: JobLevel and MonthlyIncome have a strong positive correlation of 0.9503. Employees at higher job levels generally earn higher monthly incomes.
 
-2. **Work experience and job level:** JobLevel and TotalWorkingYears have a strong positive correlation of **0.7822**. Greater work experience is associated with higher job levels.
+2. Department-wise Employee Attrition
 
-3. **Performance and salary hike:** PercentSalaryHike and PerformanceRating have a strong positive correlation of **0.7736**. Higher performance ratings are associated with higher salary hike percentages.
+The Sales department has the highest employee attrition rate at 20.63%, followed by Human Resources at 19.05% and Research & Development at 13.84%.
+- Sales: 92 out of 446 employees left.
+- Human Resources: 12 out of 63 employees left.
+- Research & Development: 133 out of 961 employees left.
 
+3.Overtime and Employee Attrition
+
+Employees working overtime have a significantly higher attrition rate compared to employees who do not work overtime.
+- Overtime – Yes: 30.53%
+- Overtime – No: 10.44%
+Finding: Employees working overtime have approximately 2.92 times the attrition rate of employees who do not work overtime. This suggests a strong association between overtime and employee turnover.
 ## 4. Recommendations
 
-1. **Improve employee retention:** Monitor attrition rates across departments, job roles, overtime status and job satisfaction levels. Investigate groups with higher attrition rates and develop suitable retention strategies.
+1. Improve employee retention: Monitor attrition rates across departments, job roles, overtime status and job satisfaction levels. Investigate groups with higher attrition rates and develop suitable retention strategies.
 
-2. **Support employee development:** Provide career development opportunities, training programmes and fair performance-based salary reviews to support employee growth and satisfaction.
+2. Support employee development: Provide career development opportunities, training programmes and fair performance-based salary reviews to support employee growth and satisfaction.
 
 ## 5. Limitations
 
